@@ -1,0 +1,6 @@
+promise write file
+ how are you?
+ how are you sync?
+ i am fine async
+promise is also good!
+promise is also good!
